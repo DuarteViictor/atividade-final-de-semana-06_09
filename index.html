@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sobre mim</title>
+    <style>
+        .imagem-redonda {
+          width: 300px;
+          height: 300px;
+          border-radius: 50%;
+          object-fit: cover;
+        }
+      
+        .titulo-piscando {
+          animation: piscar 2s infinite;
+        }
+    
+        @keyframes piscar {
+          0%, 100% { opacity: 1; }
+          50% { opacity: 0; }
+        }
+         body {
+          background-image: url("imagem_fundo.png")
+        }
+        .conteiner {
+          text-align: center;
+          background-color: rgba(255, 255, 255, 0.795);
+          width: 700px;
+          height: 700px;
+          margin:0 auto;
+          border-radius: 10%;
+        }
+      </style>
+</head>
+<body>
+    <div class = "conteiner">
+
+    <h1 class="titulo-piscando">Olá, meu nome é Victor Hugo Duarte.</h1>
+    
+    <img src="imagem_atividade.png" alt="imagem-redonda" class="imagem-redonda">
+
+    <h2 class = "titulo-piscando">Sobre mim: </h2>
+
+    <p>Tenho 28 anos, trabalho na fabrica da Intelbras a um poucos mais de 2 anos, e foi la onde descobri um interesse muito grande pela área da tecnologia.<br><br>
+    Comecei pelo curso de eletrônica, acabei não me identificando muito com o curso, e la também foi meu primeiro contato com programação.<br><br>
+    Onde me despertou muito mais interesse do que a área de eletrônica em si. Então resolvi mudar para ADS e começar a aprofundar meus estudos no curso.<br><br>
+    Ainda não tenho preferência por uma área específica dentro da TI, e atualmente estou gostando muito de desenvolver.
+    </p>
+
+    </div>
+    
+</body>
+</html>
